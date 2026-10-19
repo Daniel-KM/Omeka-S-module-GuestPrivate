@@ -2,6 +2,7 @@
 
 namespace GuestPrivate\Form;
 
+use Common\Form\Element as CommonElement;
 use Laminas\Form\Element;
 use Laminas\Form\Fieldset;
 
@@ -49,7 +50,7 @@ class SettingsFieldset extends Fieldset
             ])
             ->add([
                 'name' => 'guestprivate_restrict_api',
-                'type' => Element\Radio::class,
+                'type' => CommonElement\OptionalRadio::class,
                 'options' => [
                     'element_group' => 'guest',
                     'label' => 'Restrict api to authenticated users', // @translate
