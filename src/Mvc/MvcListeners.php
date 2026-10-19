@@ -180,21 +180,23 @@ class MvcListeners extends AbstractListenerAggregate
             return;
         }
 
-        // Output message directly via 401 instead of 403.
+        // Output message directly via 401 instead of 403. Returning the
+        // response stops the route event and skips the dispatch.
         // TODO Log access error in Omeka?
-
-        http_response_code(401);
-        header('Content-Type: application/ld+json');
 
         $translator = $services->get('MvcTranslator');
 
-        echo json_encode([
+        /** @var \Laminas\Http\PhpEnvironment\Response $response */
+        $response = $event->getResponse();
+        $response->setStatusCode(401);
+        $response->getHeaders()->addHeaderLine('Content-Type', 'application/ld+json');
+        $response->setContent(json_encode([
             '@context' => 'https://www.w3.org/ns/hydra/context.jsonld',
             '@type' => 'Error',
             'statusCode' => 401,
             'title' => $translator->translate('Unauthorized (401)'), // @translate
-            'description' => $translator->translate('You do not have permission to access this resource.'), // @translate'
-        ], 448);
-        die();
+            'description' => $translator->translate('You do not have permission to access this resource.'), // @translate
+        ], 448));
+        return $response;
     }
 }
