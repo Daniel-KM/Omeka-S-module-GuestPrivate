@@ -27,7 +27,6 @@ if (!defined('COMMON_PSR4_FALLBACK')) {
 
 use Common\TraitModule;
 use GuestPrivate\Permissions\Acl as GuestPrivateAcl;
-use GuestPrivate\Permissions\Assertion as GuestPrivateAssertion;
 use Laminas\EventManager\Event;
 use Laminas\EventManager\SharedEventManagerInterface;
 use Laminas\Mvc\MvcEvent;
@@ -70,8 +69,8 @@ class Module extends AbstractModule
         $services = $this->getServiceLocator();
         $acl = $services->get('Omeka\Acl');
 
-        // The private site role can see private site, but not the private
-        // pages, neither the private resources.
+        // The private site role can see all sites and pages, public or private,
+        // but not the private resources.
 
         // Other modules can add the same role for easier management.
         if (!$acl->hasRole(GuestPrivateAcl::ROLE_GUEST_PRIVATE_SITE)) {
@@ -98,18 +97,6 @@ class Module extends AbstractModule
                     'view-all',
                 ]
             )
-            /*
-            ->allow(
-                [GuestPrivateAcl::ROLE_GUEST_PRIVATE_SITE],
-                [\Omeka\Entity\SitePage::class],
-                [
-                    'read',
-                    'view-all',
-                ],
-                new OmekaAssertion\SitePageIsPublicAssertion
-            )
-            */
-            // FIXME Allow access only to public pages of private site.
             ->allow(
                 [GuestPrivateAcl::ROLE_GUEST_PRIVATE_SITE],
                 [\Omeka\Entity\SitePage::class],
@@ -117,7 +104,6 @@ class Module extends AbstractModule
                     'read',
                     'view-all',
                 ]
-                // new GuestPrivateAssertion\SitePageIsPublicAllSitesAssertion()
             )
         ;
 
