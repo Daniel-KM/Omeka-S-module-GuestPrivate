@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-05 00:00+0000\n"
+"POT-Creation-Date: 2026-10-19 00:00+0000\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Daniel Berthereau <Daniel.fr@Berthereau.net>\n"
 "Language-Team: \n"
@@ -17,11 +17,20 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Poedit 3.6\n"
 
-#: src/Mvc/MvcListeners.php:195
+#: data/scripts/upgrade.php:19 Module.php:67
+#, php-format
+msgid "The module %1$s should be upgraded to version %2$s or later."
+msgstr "Le module %1$s doit être mis à niveau à la version %2$s ou supérieure."
+
+#: data/scripts/upgrade.php:23
+msgid "Missing requirement. Unable to upgrade."
+msgstr "Pré-requis absent. Impossible de mettre à jour."
+
+#: src/Mvc/MvcListeners.php:197
 msgid "Unauthorized (401)"
 msgstr "Accès non autorisé (401)"
 
-#: src/Mvc/MvcListeners.php:196
+#: src/Mvc/MvcListeners.php:198
 msgid "You do not have permission to access this resource."
 msgstr "Vous n'êtes pas autorisé à accéder à cette ressource."
 
@@ -33,11 +42,11 @@ msgstr "Moteurs de recherche"
 msgid "Search config"
 msgstr "Page de recherche"
 
-#: Module.php:82 config/module.config.php:17
+#: Module.php:97 config/module.config.php:17
 msgid "Guest private site"
 msgstr "Invité sur site privé"
 
-#: Module.php:128 config/module.config.php:11
+#: Module.php:130 config/module.config.php:11
 msgid "Guest private"
 msgstr "Invité privé"
 
@@ -50,24 +59,24 @@ msgstr "Le paramètre « site par défaut » renvoie à un site inexistant."
 msgid "advanced-search"
 msgstr "advanced-search"
 
-#: src/Form/SettingsFieldset.php:13 src/Form/SettingsFieldset.php:16
+#: src/Form/SettingsFieldset.php:14 src/Form/SettingsFieldset.php:17
 msgid "Guest"
 msgstr "Invité"
 
-#: src/Form/SettingsFieldset.php:31
+#: src/Form/SettingsFieldset.php:32
 msgid "Redirect default top route to login when there is no public site"
 msgstr ""
 "Rediriger la route Top vers la connexion quand il n’y a pas de site public"
 
-#: src/Form/SettingsFieldset.php:43
+#: src/Form/SettingsFieldset.php:44
 msgid "Apply the theme to the default login page"
 msgstr "Appliquer le thème à la page de connexion par défaut"
 
-#: src/Form/SettingsFieldset.php:55
+#: src/Form/SettingsFieldset.php:56
 msgid "Restrict api to authenticated users"
 msgstr "Restreindre l’api aux utilisateurs authentifiés"
 
-#: src/Form/SettingsFieldset.php:56
+#: src/Form/SettingsFieldset.php:57
 msgid ""
 "This setting is useful when all sites are private, but resources are public. "
 "The api remains available with credentials and the local api remains "
@@ -77,19 +86,19 @@ msgstr ""
 "ressources sont publiques. L’api reste disponible avec les informations "
 "d’identification et de même pour l’api locale quand on est connecté."
 
-#: src/Form/SettingsFieldset.php:58
+#: src/Form/SettingsFieldset.php:59
 msgid "No restriction"
 msgstr "Sans restriction"
 
-#: src/Form/SettingsFieldset.php:59
+#: src/Form/SettingsFieldset.php:60
 msgid "Public api only"
 msgstr "Api publique seulement"
 
-#: src/Form/SettingsFieldset.php:60
+#: src/Form/SettingsFieldset.php:61
 msgid "Local api only"
 msgstr "Api locale seulement"
 
-#: src/Form/SettingsFieldset.php:61
+#: src/Form/SettingsFieldset.php:62
 msgid "Public api and local api"
 msgstr "Api publique et api locale"
 

@@ -1,28 +1,34 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
-# FIRST AUTHOR [EMAIL@ADDRESS](mailto:EMAIL@ADDRESS), YEAR.
-#
 #, fuzzy
 msgid ""
 msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fi_FI\n"
+"Language-Team: \n"
+"Last-Translator: Daniel Berthereau <Daniel.fr@Berthereau.net>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-10-19 00:00+0000\n"
+"POT-Creation-Date: 2026-10-19 00:00+0000\n"
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-10 00:00+0000\n"
-"PO-Revision-Date: 2026-07-28 13:55+0300\n"
-"Last-Translator: Matti Lassila <matti.lassila@gmail.com>\n"
-"Language-Team: \n"
-"Language: fi_FI\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.6\n"
 
-#: src/Mvc/MvcListeners.php:191
+#: data/scripts/upgrade.php:19
+#: Module.php:67
+#, fuzzy,php-format
+msgid "The module %1$s should be upgraded to version %2$s or later."
+msgstr "Moduuli %1$s tulisi päivittää versioon %2$s tai uudempaan."
+
+#: data/scripts/upgrade.php:23
+#, fuzzy
+msgid "Missing requirement. Unable to upgrade."
+msgstr "Vaatimus puuttuu. Päivitystä ei voida suorittaa."
+
+#: src/Mvc/MvcListeners.php:197
 msgid "Unauthorized (401)"
 msgstr "Unauthorized (401)"
 
-#: src/Mvc/MvcListeners.php:192
+#: src/Mvc/MvcListeners.php:198
 msgid "You do not have permission to access this resource."
 msgstr "Ei käyttöoikeutta tähän resurssiin."
 
@@ -34,11 +40,13 @@ msgstr "Hakujen hallinta"
 msgid "Search config"
 msgstr "Hakuasetukset"
 
-#: Module.php:53 config/module.config.php:17
+#: Module.php:97
+#: config/module.config.php:17
 msgid "Guest private site"
 msgstr "Vieraspääsy yksityisiin sivustoihin"
 
-#: Module.php:99 config/module.config.php:11
+#: Module.php:130
+#: config/module.config.php:11
 msgid "Guest private"
 msgstr "Vieraspääsy yksityisiin sisältöihin"
 
@@ -46,22 +54,50 @@ msgstr "Vieraspääsy yksityisiin sisältöihin"
 msgid "The setting \"default site\" refers to an inexisting site."
 msgstr "Asetus \"oletussivusto\" viittaa sivustoon, jota ei ole olemassa."
 
-#: src/Form/SettingsFieldset.php:13 src/Form/SettingsFieldset.php:16
+#: src/View/Helper/UserBarDelegator.php:104
+#: src/View/Helper/UserBarDelegator.php:106
+#, fuzzy
+msgid "advanced-search"
+msgstr "tarkennettu haku"
+
+#: src/Form/SettingsFieldset.php:14
+#: src/Form/SettingsFieldset.php:17
 msgid "Guest"
 msgstr "Vieras"
 
-#: src/Form/SettingsFieldset.php:31
+#: src/Form/SettingsFieldset.php:32
 msgid "Redirect default top route to login when there is no public site"
 msgstr "Ohjaa oletusarvoinen ylätason reitti kirjautumissivulle, kun julkista sivustoa ei ole"
 
-#: src/Form/SettingsFieldset.php:43
+#: src/Form/SettingsFieldset.php:44
 msgid "Apply the theme to the default login page"
 msgstr "Käytä teemaa oletusarvoisella kirjautumissivulla"
 
-#: src/Form/SettingsFieldset.php:55
-msgid "Disable public api and local api"
-msgstr "Poista julkinen API ja paikallinen API käytöstä"
-
 #: src/Form/SettingsFieldset.php:56
+#, fuzzy
+msgid "Restrict api to authenticated users"
+msgstr "Rajoita sovellusrajapinta vain todennettuihin käyttäjiin"
+
+#: src/Form/SettingsFieldset.php:57
 msgid "This setting is useful when all sites are private, but resources are public. The api remains available with credentials and the local api remains available when logged."
 msgstr "Tämä asetus on hyödyllinen, kun kaikki sivustot ovat yksityisiä mutta resurssit ovat julkisia. API on edelleen käytettävissä tunnistetiedoilla, ja paikallinen API on edelleen käytettävissä, kun käyttäjä on kirjautunut sisään."
+
+#: src/Form/SettingsFieldset.php:59
+#, fuzzy
+msgid "No restriction"
+msgstr "Ei rajoituksia"
+
+#: src/Form/SettingsFieldset.php:60
+#, fuzzy
+msgid "Public api only"
+msgstr "Vain julkinen sovellusrajapinta"
+
+#: src/Form/SettingsFieldset.php:61
+#, fuzzy
+msgid "Local api only"
+msgstr "Vain paikallinen sovellusrajapinta"
+
+#: src/Form/SettingsFieldset.php:62
+#, fuzzy
+msgid "Public api and local api"
+msgstr "Julkinen sovellusrajapinta ja paikallinen sovellusrajapinta"
