@@ -6,8 +6,8 @@ Guest Private (module for Omeka S)
 > than the previous repository.__
 
 [Guest Private] is a module for [Omeka S] that creates two roles to manage
-users: `guest_private_site`, who can see all sites, public or private, but not
-private pages or private resources; `guest_private`, who can see all sites, site
+users: `guest_private_site`, who can see all sites and site pages, public or
+private, but not private resources; `guest_private`, who can see all sites, site
 pages and resources that are public or private. They don't have admin permission
 and cannot go to the admin board.
 
@@ -45,6 +45,16 @@ Usage
 -----
 
 Simply set the role "Guest private site" or "Guest private" in the user settings.
+
+### Login when all sites are private
+
+Two main settings help when there is no public site:
+
+- "Redirect default top route to login when there is no public site": anonymous
+  visitors of the root url get the login page directly.
+- "Apply the theme to the default login page": the login, create password and
+  forgot password pages use the theme of the default site (main setting
+  "Default site"), even if this site is private.
 
 ### Restrict api
 
@@ -114,12 +124,12 @@ This module was build for the [Fondation Maison de Salins].
 [Access]: https://gitlab.com/Daniel-KM/Omeka-S-module-Access
 [Common]: https://gitlab.com/Daniel-KM/Omeka-S-module-Common
 [GitLab]: https://gitlab.com/Daniel-KM/Omeka-S-module-GuestPrivate
+[GuestPrivate.zip]: https://gitlab.com/Daniel-KM/Omeka-S-module-GuestPrivate/-/releases
 [installing a module]: https://omeka.org/s/docs/user-manual/modules/#installing-modules
 [module issues]: https://gitlab.com/Daniel-KM/Omeka-S-module-GuestPrivate/-/work_items
 [CeCILL v2.1]: https://www.cecill.info/licences/Licence_CeCILL_V2.1-en.html
 [GNU/GPL]: https://www.gnu.org/licenses/gpl-3.0.html
 [FSF]: https://www.fsf.org
 [OSI]: http://opensource.org
-[GitLab]: https://gitlab.com/Daniel-KM
 [Fondation Maison de Salins]: https://collections.maison-salins.fr
 [Daniel-KM]: https://gitlab.com/Daniel-KM "Daniel Berthereau"
