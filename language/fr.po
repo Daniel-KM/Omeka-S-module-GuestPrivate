@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-19 00:00+0000\n"
+"POT-Creation-Date: 2026-12-14 07:41+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Daniel Berthereau <Daniel.fr@Berthereau.net>\n"
 "Language-Team: \n"
@@ -32,7 +32,7 @@ msgstr "Accès non autorisé (401)"
 
 #: src/Mvc/MvcListeners.php:198
 msgid "You do not have permission to access this resource."
-msgstr "Vous n'êtes pas autorisé à accéder à cette ressource."
+msgstr "Vous n’êtes pas autorisé à accéder à cette ressource."
 
 #: src/View/Helper/UserBarDelegator.php:129
 msgid "Search manager"
